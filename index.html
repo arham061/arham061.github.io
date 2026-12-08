@@ -7,7 +7,7 @@
   <meta name="description" content="Arham Shahzad — AI and robotics master's student. A few things I've built in computer vision, audio learning, and robotics.">
   <title>Arham Shahzad · AI, robots & a little curiosity</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261208-1">
+  <link rel="stylesheet" href="style.css?v=20261208-2">
   <script src="script.js?v=20261123-2" defer></script>
 </head>
 <body>
@@ -66,7 +66,10 @@
       </div>
     </section>
 
-    <section class="current wrap" aria-labelledby="current-title"><div class="current-label"><span class="signal"></span> IN THE WORKSHOP</div><div><h2 id="current-title">These are the robots<br>I'm looking for.</h2><p>Right now, I'm exploring object pushing with a LeKiwi robot in MuJoCo: simulation, teleoperation, and understanding why a seemingly simple push goes sideways.</p><span class="status-label">Ongoing master's project · More experiments ahead</span></div><div class="robot-sketch" aria-hidden="true"><div class="robot-head"><i></i><i></i></div><div class="robot-neck"></div><div class="robot-base"><span></span></div><div class="robot-wheel left"></div><div class="robot-wheel right"></div><div class="push-cube"></div></div></section>
+    <section class="current wrap lekiwi-project" id="lekiwi" aria-labelledby="current-title">
+      <div class="lekiwi-copy"><p class="eyebrow"><span class="signal"></span> IN THE WORKSHOP · LEKIWI</p><h2 id="current-title">These are the robots<br>I'm looking for.</h2><p class="lekiwi-intro">A simple push. A surprisingly interesting problem.</p><p>I'm working on object pushing with LeKiwi as part of our team's master's project. I started in MuJoCo, testing straight pushes, misalignment, and what happens when an object slips towards a wheel. Now I'm testing on the real robot in the lab.</p><div class="lekiwi-notes"><div><h3>My part</h3><p>I built the pushing experiments in simulation and explored wheel guards to keep objects away from the wheels.</p></div><div><h3>The tricky bit</h3><p>Once an object gets close to the chassis, the cameras can lose sight of it. I'm exploring how to keep pushing without losing track of what's happening.</p></div></div><span class="status-label">Ongoing master's project · Simulation → lab experiments</span></div>
+      <figure class="lekiwi-demo"><div class="lekiwi-video-frame"><video controls muted loop playsinline preload="none" poster="lekiwi-lab-poster.jpg" width="720" height="720" aria-label="LeKiwi approaching and making contact with a small hourglass during a lab test"><source src="lekiwi-lab-square.mp4" type="video/mp4">Your browser doesn't support video. <a href="lekiwi-lab-square.gif">Watch the square GIF</a>.</video></div><figcaption><span>From simulation to the lab.<br><small>A real-robot approach and contact test.</small></span><a href="lekiwi-lab-square.gif">Square GIF ↗</a></figcaption></figure>
+    </section>
 
     <section class="about wrap" id="about" aria-labelledby="about-title"><div><p class="eyebrow">The human behind the commits</p><h2 id="about-title">Hi, I'm Arham.<br><span>Still figuring things out.<br>Still building.</span></h2>
       <figure class="lab-photo"><img src="arham-lekiwi.webp" alt="Me holding our turquoise LeKiwi robot in the lab, giving a thumbs-up" width="760" height="842" loading="lazy" decoding="async"><figcaption>Me &amp; LeKiwi, in the lab.</figcaption></figure>
